@@ -1,0 +1,417 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		22001EE7E76F94EB42102DAE /* PomodoroSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0477C85C9D5606B830C3AE04 /* PomodoroSession.swift */; };
+		7DBBD090473821651C63780A /* PomodoroSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0477C85C9D5606B830C3AE04 /* PomodoroSession.swift */; };
+		8B0E4CDA9139FE8D1DD82170 /* WatchContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3331C55CE811B50F0AD185CE /* WatchContentView.swift */; };
+		BC7360998E1C790E3B83B090 /* PomodoroTimerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B52FC923A390609C4DF94B1A /* PomodoroTimerApp.swift */; };
+		D7BAC399F11511480079DFB2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D9C68BAEFF1870E6B28F50F /* ContentView.swift */; };
+		E0357CD9F9494E4504AA0D7F /* PomodoroWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB1A53DBFCFBE2483A8AB071 /* PomodoroWatchApp.swift */; };
+		F321482BE92DFA2F610F82DA /* PomodoroWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 6CD81A90051B0F6835FD5DEE /* PomodoroWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F1BF61BD07893E063DBB0223 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BC466072418F248330B6ABAB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A94BA44B824BD7C4F883D528;
+			remoteInfo = PomodoroWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2271C202FAA0B0793BC93DC3 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				F321482BE92DFA2F610F82DA /* PomodoroWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0477C85C9D5606B830C3AE04 /* PomodoroSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroSession.swift; sourceTree = "<group>"; };
+		3331C55CE811B50F0AD185CE /* WatchContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchContentView.swift; sourceTree = "<group>"; };
+		6CD81A90051B0F6835FD5DEE /* PomodoroWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PomodoroWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D4121038FE7FCFC70424658 /* PomodoroTimer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PomodoroTimer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D9C68BAEFF1870E6B28F50F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AB1A53DBFCFBE2483A8AB071 /* PomodoroWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroWatchApp.swift; sourceTree = "<group>"; };
+		B52FC923A390609C4DF94B1A /* PomodoroTimerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroTimerApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		044CC60F469C01B418E8E1EE /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				0477C85C9D5606B830C3AE04 /* PomodoroSession.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		6CFD5C5ED76D067A31BFF1A1 /* PomodoroWatch */ = {
+			isa = PBXGroup;
+			children = (
+				AB1A53DBFCFBE2483A8AB071 /* PomodoroWatchApp.swift */,
+				3331C55CE811B50F0AD185CE /* WatchContentView.swift */,
+			);
+			path = PomodoroWatch;
+			sourceTree = "<group>";
+		};
+		B1509D76AE97DD1E3BC56FDF = {
+			isa = PBXGroup;
+			children = (
+				FF15F70EE610326A48CE557A /* PomodoroTimer */,
+				6CFD5C5ED76D067A31BFF1A1 /* PomodoroWatch */,
+				044CC60F469C01B418E8E1EE /* Shared */,
+				D6B2FA9B2D5E2146A749E2DD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D6B2FA9B2D5E2146A749E2DD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8D4121038FE7FCFC70424658 /* PomodoroTimer.app */,
+				6CD81A90051B0F6835FD5DEE /* PomodoroWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FF15F70EE610326A48CE557A /* PomodoroTimer */ = {
+			isa = PBXGroup;
+			children = (
+				8D9C68BAEFF1870E6B28F50F /* ContentView.swift */,
+				B52FC923A390609C4DF94B1A /* PomodoroTimerApp.swift */,
+			);
+			path = PomodoroTimer;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A94BA44B824BD7C4F883D528 /* PomodoroWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A34ABBA7E3DD1ED345E6681 /* Build configuration list for PBXNativeTarget "PomodoroWatch" */;
+			buildPhases = (
+				2030A4616837BC3DD4E6B9F8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PomodoroWatch;
+			productName = PomodoroWatch;
+			productReference = 6CD81A90051B0F6835FD5DEE /* PomodoroWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D3EA4DC4EA6D9FE19630809C /* PomodoroTimer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9636B51DD74B9C958278E9B5 /* Build configuration list for PBXNativeTarget "PomodoroTimer" */;
+			buildPhases = (
+				6152AE08A481973F9EAEBA49 /* Sources */,
+				2271C202FAA0B0793BC93DC3 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				43D8377C5CD3520B3F1A6FE6 /* PBXTargetDependency */,
+			);
+			name = PomodoroTimer;
+			productName = PomodoroTimer;
+			productReference = 8D4121038FE7FCFC70424658 /* PomodoroTimer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BC466072418F248330B6ABAB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 72DEBE9849DC1358A21351B8 /* Build configuration list for PBXProject "PomodoroTimer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B1509D76AE97DD1E3BC56FDF;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D3EA4DC4EA6D9FE19630809C /* PomodoroTimer */,
+				A94BA44B824BD7C4F883D528 /* PomodoroWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2030A4616837BC3DD4E6B9F8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22001EE7E76F94EB42102DAE /* PomodoroSession.swift in Sources */,
+				E0357CD9F9494E4504AA0D7F /* PomodoroWatchApp.swift in Sources */,
+				8B0E4CDA9139FE8D1DD82170 /* WatchContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6152AE08A481973F9EAEBA49 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7BAC399F11511480079DFB2 /* ContentView.swift in Sources */,
+				7DBBD090473821651C63780A /* PomodoroSession.swift in Sources */,
+				BC7360998E1C790E3B83B090 /* PomodoroTimerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		43D8377C5CD3520B3F1A6FE6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A94BA44B824BD7C4F883D528 /* PomodoroWatch */;
+			targetProxy = F1BF61BD07893E063DBB0223 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1EEC62DEB0F75FF555E7BE94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		2C18216AE8F34A89A01A7430 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Pomodoro;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hiroakissh.PomodoroTimer.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		66D6B0638F084A70DAB2B2BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Pomodoro;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hiroakissh.PomodoroTimer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ADA75CB932A870173A3943DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Pomodoro;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hiroakissh.PomodoroTimer.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		EA151A1EC3AA6085A06B12F9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Pomodoro;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hiroakissh.PomodoroTimer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F490B55BBE9FF799A1F36985 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3A34ABBA7E3DD1ED345E6681 /* Build configuration list for PBXNativeTarget "PomodoroWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2C18216AE8F34A89A01A7430 /* Debug */,
+				ADA75CB932A870173A3943DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		72DEBE9849DC1358A21351B8 /* Build configuration list for PBXProject "PomodoroTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1EEC62DEB0F75FF555E7BE94 /* Debug */,
+				F490B55BBE9FF799A1F36985 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9636B51DD74B9C958278E9B5 /* Build configuration list for PBXNativeTarget "PomodoroTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				66D6B0638F084A70DAB2B2BF /* Debug */,
+				EA151A1EC3AA6085A06B12F9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BC466072418F248330B6ABAB /* Project object */;
+}
